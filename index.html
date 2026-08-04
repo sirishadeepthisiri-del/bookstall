@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Bookstall - Your One-Stop Destination for Books</title>
+    <meta name="description" content="JS Bookstall offers a wide range of books including school books, college books, novels, and competitive exam books.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Phosphor Icons (Modern icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="JS Bookstall Logo" class="logo-img" id="site-logo">
+                <span class="logo-text">JS Bookstall</span>
+            </a>
+            
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#books" class="nav-link">Books</a></li>
+                    <li class="nav-item"><a href="#categories" class="nav-link">Categories</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <!-- Close Button (Mobile) -->
+                <div class="nav-close" id="nav-close">
+                    <i class="ph ph-x"></i>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#books" class="btn btn-primary btn-sm">Shop Now</a>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="ph ph-list"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&q=80&w=2000" alt="Bookstore Background">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-subtitle">Premium Book Collection</span>
+                    <h1 class="hero-title">Welcome to <br><span class="text-gradient">JS Bookstall</span></h1>
+                    <p class="hero-description">
+                        Your One-Stop Destination for Books. Discover a world of knowledge and imagination with our carefully curated selection of school, college, and story books.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#books" class="btn btn-primary">
+                            Explore Books <i class="ph ph-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Highlight Section -->
+        <section class="categories-section section" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Shop by Category</h2>
+                    <p class="section-subtitle">Find exactly what you're looking for in our organized collections.</p>
+                </div>
+                
+                <div class="category-grid" id="category-grid">
+                    <!-- Categories rendered by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Books Section -->
+        <section class="books-section section bg-light" id="books">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Books</h2>
+                    <p class="section-subtitle">Explore our most popular books across all categories.</p>
+                </div>
+
+                <div class="books-controls">
+                    <div class="search-box">
+                        <i class="ph ph-magnifying-glass search-icon"></i>
+                        <input type="text" id="search-input" placeholder="Search for books, authors...">
+                    </div>
+                    
+                    <div class="filter-box">
+                        <i class="ph ph-funnel filter-icon"></i>
+                        <select id="category-filter">
+                            <option value="All">All Categories</option>
+                            <option value="School Books">School Books</option>
+                            <option value="College Books">College Books</option>
+                            <option value="Competitive Exam Books">Competitive Exam Books</option>
+                            <option value="Story Books">Story Books</option>
+                            <option value="Novels">Novels</option>
+                            <option value="Children's Books">Children's Books</option>
+                            <option value="General Knowledge">General Knowledge</option>
+                            <option value="Stationery">Stationery</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="books-grid" id="books-grid">
+                    <!-- Book cards rendered by JS -->
+                </div>
+                
+                <div id="no-results" class="no-results hidden">
+                    <i class="ph ph-books"></i>
+                    <h3>No books found</h3>
+                    <p>Try adjusting your search or category filter.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section section" id="about">
+            <div class="container about-container">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&q=80&w=800" alt="About JS Bookstall" class="img-fluid rounded-shadow">
+                    <div class="experience-badge">
+                        <span class="badge-number">10+</span>
+                        <span class="badge-text">Years of<br>Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-subtitle-small">About Us</span>
+                    <h2 class="section-title">More Than Just a Bookstall</h2>
+                    <p class="about-text">
+                        Welcome to <strong>JS Bookstall</strong>, a trusted hub for students, avid readers, and book lovers. We are dedicated to providing an extensive range of high-quality books spanning educational curricula, competitive exams, timeless novels, and children's literature.
+                    </p>
+                    <p class="about-text">
+                        Our core mission is to foster a love for reading and facilitate education by offering top-tier customer service and easy access to knowledge. Whether you're preparing for a critical exam or seeking an escape through fiction, we have the right book waiting for you.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="ph-fill ph-check-circle text-primary"></i>
+                            <span>Quality Books</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="ph-fill ph-check-circle text-primary"></i>
+                            <span>Vast Collection</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="ph-fill ph-check-circle text-primary"></i>
+                            <span>Great Customer Service</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="ph-fill ph-check-circle text-primary"></i>
+                            <span>Best Prices</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section section bg-light" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Have questions or looking for a specific book? Reach out to us!</p>
+                </div>
+
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="ph ph-map-pin"></i></div>
+                            <div class="contact-details">
+                                <h3>Visit Us</h3>
+                                <p>[Enter your bookstall address here]</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="ph ph-phone"></i></div>
+                            <div class="contact-details">
+                                <h3>Call Us</h3>
+                                <p>[Enter your phone number here]</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="ph ph-envelope-simple"></i></div>
+                            <div class="contact-details">
+                                <h3>Email Us</h3>
+                                <p>[Enter your email here]</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon"><i class="ph ph-clock"></i></div>
+                            <div class="contact-details">
+                                <h3>Opening Hours</h3>
+                                <p>[Enter opening hours here]</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-buttons">
+                            <a href="tel:+" class="btn btn-primary w-100">
+                                <i class="ph-fill ph-phone-call"></i> Call Now
+                            </a>
+                            <a href="https://wa.me/" target="_blank" class="btn btn-whatsapp w-100">
+                                <i class="ph-fill ph-whatsapp-logo"></i> WhatsApp Us
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-map">
+                        <div class="map-container">
+                            <!-- Replace src with your Google Maps embed link -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.001696423075!2d77.6387063!3d12.9715987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzE3LjgiTiA3N8KwMzgnMTkuMyJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin" 
+                                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+                            </iframe>
+                        </div>
+                        
+                        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                            <h3>Send a Message</h3>
+                            <div class="form-group">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Send Message <i class="ph ph-paper-plane-right"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo footer-logo">
+                        <img src="assets/logo.png" alt="JS Bookstall Logo" class="logo-img footer-logo-img">
+                        <span class="logo-text text-white">JS Bookstall</span>
+                    </a>
+                    <p class="footer-desc">
+                        Your trusted destination for all kinds of books. Providing quality education materials and captivating stories for readers of all ages.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#" class="social-link"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="#" class="social-link"><i class="ph-fill ph-twitter-logo"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#books">Books</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="document.getElementById('category-filter').value='School Books'; document.getElementById('category-filter').dispatchEvent(new Event('change')); window.location.href='#books'">School Books</a></li>
+                        <li><a href="#" onclick="document.getElementById('category-filter').value='College Books'; document.getElementById('category-filter').dispatchEvent(new Event('change')); window.location.href='#books'">College Books</a></li>
+                        <li><a href="#" onclick="document.getElementById('category-filter').value='Novels'; document.getElementById('category-filter').dispatchEvent(new Event('change')); window.location.href='#books'">Novels</a></li>
+                        <li><a href="#" onclick="document.getElementById('category-filter').value='Competitive Exam Books'; document.getElementById('category-filter').dispatchEvent(new Event('change')); window.location.href='#books'">Competitive Exams</a></li>
+                        <li><a href="#" onclick="document.getElementById('category-filter').value='Children\'s Books'; document.getElementById('category-filter').dispatchEvent(new Event('change')); window.location.href='#books'">Children's Books</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="ph ph-map-pin"></i>
+                            <span>[Enter address here]</span>
+                        </li>
+                        <li>
+                            <i class="ph ph-phone"></i>
+                            <span>[Enter phone here]</span>
+                        </li>
+                        <li>
+                            <i class="ph ph-envelope-simple"></i>
+                            <span>[Enter email here]</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 JS Bookstall. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="books.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
